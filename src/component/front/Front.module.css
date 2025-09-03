@@ -1,0 +1,49 @@
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 20%;
+    background-color: white;
+    box-shadow: 0 5px 10px rgb(191, 191, 191);
+    z-index: 1;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 40px;
+    margin-left: 0;
+    li{
+        list-style: none;
+        font-size: 30px;
+        color: black;
+    }
+}
+
+.search{
+    width: 350px;
+    height: 30px;
+}
+
+.Link{
+    color: black;
+}
+
+.post{
+    position: absolute;
+    top: 22%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.logo{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    left: -50px;
+    top: -20px;
+}
